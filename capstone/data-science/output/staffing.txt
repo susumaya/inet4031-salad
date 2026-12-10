@@ -1,0 +1,8 @@
+Incidents per weekday (last 4 weeks): 164
+Busiest hour: 10:00 (23% of the day)
+Assumptions: 10 min per incident, agents busy 70% of the hour
+
+Agents needed in an average hour: 4.3 -> 5
+Agents needed in the busiest hour: 9.2 -> 10
+With 20% growth, average hour: 6
+With 20% growth, busiest hour: 11
