@@ -10,3 +10,4 @@ I make fake incident data, study it, and give her a staffing number.
 3. ~/data-science-venv/bin/pip install pandas matplotlib scipy csvkit
 4. python3 capstone/data-science/generate_data.py
 5. ~/data-science-venv/bin/python capstone/data-science/data_quality.py
+6. ./capstone/data-science/run_all.sh   (the one command: data, quality check, 3 CSVs, 3 charts, stats)
