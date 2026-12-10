@@ -1,6 +1,6 @@
-# inet4031-salad
 
-INET 4031 labs and capstone.
+
+# INET 4031 Capstone
 
 ## How to run this (Data Science capstone)
 
