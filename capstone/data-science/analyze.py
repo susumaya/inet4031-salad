@@ -1,7 +1,7 @@
 import os
 import pandas as pd
 
-# read the fake data (parse_dates turns the date text into real dates)
+# read the fake data 
 df = pd.read_csv("capstone/data-science/data/incidents.csv", parse_dates=["created_at"])
 
 # make sure the output folder exists
@@ -34,7 +34,7 @@ import matplotlib
 matplotlib.use("Agg")   # lets charts save to a file with no screen
 import matplotlib.pyplot as plt
 
-# Chart 1: weekly volume (skip the first week, it only has one day)
+# Chart 1: weekly volume 
 full_weeks = weekly.iloc[1:]
 plt.figure(figsize=(9, 5))
 plt.plot(full_weeks["week_start"].astype(str), full_weeks["incidents"], marker="o")
