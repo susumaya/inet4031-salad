@@ -1,0 +1,6 @@
+category,median_hours,p90_hours
+Dispatch app,6.0,30.0
+Logins,1.0,5.0
+Network,9.0,45.0
+Printers,2.0,10.0
+Scanners,4.0,20.0
