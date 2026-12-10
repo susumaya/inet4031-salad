@@ -1,0 +1,3 @@
+Trend slope: 15.0 more incidents each week
+p-value: 3.668e-149
+Plain English: Weekly incidents are growing by about 15 per week, and a p-value this small means this is very unlikely to be chance. It does not tell us why volume is growing.
