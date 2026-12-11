@@ -15,4 +15,4 @@ At first I did not understand where the data would come from, because my tickets
 I would make the fake data less perfect. The category counts are almost equal and the weekly growth is a straight line, so the charts are tidier than real data would be. I would also ask what handling time per incident is realistic, since my 10 minute guess changes the staffing answer a lot.
 
 **What I learned about making a project rebuildable:**
-Every command I ran by hand has to be written down, or someone else cannot repeat it. Keeping NOTES.md, the RUNBOOK, and requirements.txt as I went means a fresh VM can follow them. (I will update this after I do the rebuild and fill in the gap log.)
+I rebuilt the project on a new VM using only my README and RUNBOOK, and it worked. The gap log shows what the README had missed: the VirtualBox settings, the network ports, turning on SSH, the GitHub sign-in, and running setup from inside the repo folder. I now write down every command and setting as I go, because I could not remember all of them during the rebuild.
