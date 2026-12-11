@@ -10,6 +10,6 @@ Author and tester: Sumaya
 | 4 | Closed rows with no fix time | 0 | Pass (0) |
 | 5 | Run the one command twice | Same data both times | Pass (12,411 rows both times) |
 | 6 | Run the one command | 3 CSV files are made | Pass |
-| 7 | Look at the 3 charts | Title, axis labels, units | |
+| 7 | Look at the 3 charts | Title, axis labels, units | Pass |
 | 8 | Read the stats check | A number and one plain sentence | Pass (slope 15.0, p = 3.7e-149) |
 | 9 | Read report.md | Ends with a staffing number | Pass |
